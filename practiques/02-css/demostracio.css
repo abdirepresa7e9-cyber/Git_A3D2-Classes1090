@@ -1,0 +1,4 @@
+/* Estils addicionals de la pàgina de demostració; el CSS original no es modifica. */
+#codi p, #codi details { margin-top: 1rem; }
+summary { cursor: pointer; }
+pre { margin-top: 1rem; padding: 1rem; background: #10101b; color: #e0e0e0; font: .9rem/1.6 monospace; white-space: pre-wrap; overflow-wrap: anywhere; }

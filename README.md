@@ -22,13 +22,16 @@ README.md
 VALIDACIO.md
 ```
 
-- HTML: contingut del portafoli original, sense CSS.
-- CSS: demostració visual sense imatges ni vídeos, amb el full d’estils original i una secció desplegable per consultar el codi o descarregar-lo.
-- Portafoli: estructura i CSS originals, amb els enllaços als recursos multimèdia originals.
+- Figma (activitat 01): enllaç directe al wireframe extern. No necessita carpeta local.
+- HTML (activitat 02): contingut del portafoli original, sense CSS.
+- CSS (activitat 03): demostració visual sense imatges ni vídeos, amb el full d’estils original i una secció desplegable per consultar el codi o descarregar-lo.
+- Portafoli (activitat 04): estructura i CSS originals, amb els enllaços als recursos multimèdia originals.
+
+Els noms de les carpetes existents es mantenen per no trencar els enllaços ni haver de moure els recursos multimèdia. La numeració visual correspon a l’ordre de les quatre activitats.
 
 ## Afegir una activitat
 
-1. Crea `practiques/04-nova-activitat/`.
+1. Crea `practiques/05-nova-activitat/`.
 2. Desa-hi el fitxer `index.html`, el CSS i els recursos de la nova pràctica. Si el fitxer té un altre nom, utilitza aquest nom en l’enllaç.
 3. Obre l’`index.html` principal. Dins de `<div class="portal-grid">`, copia un `<article class="portal">` complet.
 4. Canvia l’identificador, el número, el títol, la descripció i l’adreça `href`. Pots reutilitzar una il·lustració existent o afegir-ne una de nova.
@@ -36,18 +39,18 @@ VALIDACIO.md
 Exemple complet d’una targeta:
 
 ```html
-<article class="portal" id="activitat-04">
+<article class="portal" id="activitat-05">
     <div class="portal-art">
         <img src="assets/images/portals/fortalesa.svg" width="240" height="136" alt="" loading="lazy">
         <span class="portal-glow ambient" aria-hidden="true"></span>
-        <span class="region-number">ACTIVITAT 04</span>
+        <span class="region-number">ACTIVITAT 05</span>
     </div>
     <div class="portal-content">
         <p class="eyebrow">Nova regió</p>
         <h3>Nova activitat</h3>
         <p class="subtitle">Tema de la pràctica</p>
         <p>Descripció de l’activitat.</p>
-        <a class="button primary" href="practiques/04-nova-activitat/index.html">
+        <a class="button primary" href="practiques/05-nova-activitat/index.html">
             Entrar al portal <span aria-hidden="true">›</span>
         </a>
     </div>

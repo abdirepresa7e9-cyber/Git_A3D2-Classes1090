@@ -1,0 +1,32 @@
+{
+  "activitats": [
+    {
+      "id": "activitat-figma",
+      "nom": "Figma",
+      "arrel": null,
+      "entrada": "https://www.figma.com/design/FwNEonDfCxpNaXf0VDtreI/Pr01-Figma--Wireframe-Portfoli?node-id=0-1&t=jtNzmOlhb3gUGqGe-1",
+      "original": true
+    },
+    {
+      "id": "activitat-html",
+      "nom": "HTML",
+      "arrel": "practiques/01-html",
+      "entrada": "practiques/01-html/AbdiRepresaPortili.html",
+      "original": true
+    },
+    {
+      "id": "activitat-css",
+      "nom": "CSS",
+      "arrel": "practiques/02-css",
+      "entrada": "practiques/02-css/index.html",
+      "original": true
+    },
+    {
+      "id": "activitat-portafoli",
+      "nom": "Portafoli",
+      "arrel": "practiques/03-portafoli",
+      "entrada": "practiques/03-portafoli/AbdiRepresaPortili.html",
+      "original": true
+    }
+  ]
+}
